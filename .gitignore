@@ -1,0 +1,13 @@
+# SPM build artifacts
+.build/
+*.resolved
+
+# Zip artifacts — upload lên GitHub Release, không commit vào git
+*.zip
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcworkspace
